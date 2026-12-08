@@ -183,9 +183,9 @@ export default function Login() {
     <>
       <br />
       <span className=" text-blue-500">
-  Email address: nina@gmail.com
+  Email address: 2026@gmail.com
   <br />
-  Password: nina@123
+  Password: 2026@123
       </span>
     </>
   }
